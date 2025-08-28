@@ -5,7 +5,10 @@
       {
         "name": "next"
       }
-    ]
+    ],
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true
   },
   "include": [
     "**/*.ts",
@@ -13,6 +16,6 @@
     "next-env.d.ts",
     "next.config.ts",
     ".next/types/**/*.ts"
-  ],
+, "tailwind.config.js"  ],
   "exclude": ["node_modules"]
 }

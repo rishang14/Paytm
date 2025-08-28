@@ -16,8 +16,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body className={geist.className}>{children}</body>
+    <html lang="en"  suppressHydrationWarning={true}>
+      <body className={geist.className}  suppressHydrationWarning={true}>{children}</body >
     </html>
   );
 }
